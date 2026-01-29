@@ -548,10 +548,10 @@ export default function TRSSyndicatePage() {
                   <br />
                   Email:{" "}
                   <a
-                    href={`mailto:rafiqul@trsgroup-bd.com`}
+                    href={`mailto:rafiqul@trsgroupbd.com`}
                     className="text-blue-600 hover:underline"
                   >
-                    rafiqul@trsgroup-bd.com
+                    rafiqul@trsgroupbd.com
                   </a>
                 </p>
               </div>

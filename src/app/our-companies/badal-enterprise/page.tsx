@@ -20,7 +20,7 @@ export default function BadalEnterprisePage() {
       name: "Badal Chandra Dey",
       position: "Proprietor",
       phoneNumber: "+8801711-772287",
-      email: "badal@trsgroup-bd.com",
+      email: "badal@trsgroupbd.com",
       image: "/founders/TRS GROUP 2.jpg",
       message: `
 At TRS Group, we believe that our true strength lies in our Honesty, Integrity, and commitment to quality Work. Every service we deliver is backed by a trustful approach and a fast and spirit mindset that keeps us ahead in this competitive industry. Our focus is always on building long-term partnerships based on respect, transparency, and performance. These values have made TRS Group a trusted name both at home and abroad.

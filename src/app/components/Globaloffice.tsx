@@ -5,60 +5,60 @@ import Image from "next/image";
 const GlobalOffices: React.FC = () => {
   const offices = [
     {
-      city: "DHAKA",
-      branch: "Corporate Oﬃce",
+      city: "DHAKA Corporate Oﬃce",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       address: "House-05, Road-2/A, Block-E, Sector-17, Uttara",
       postal: "Dhaka-1230, Bangladesh",
       phone: "88-02-55074545, +8801711-778333",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "",
     },
     {
-      city: "DHAKA",
-      branch: "Registered Oﬃce",
+      city: "DHAKA Registered Oﬃce",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       address: "37, Mukta Bangla Shopping Complex (4th Floor), Mirpur-1",
       postal: "Dhaka-1216, Bangladesh",
       phone: "88-02-55074545, +8801711-778444",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "https://maps.app.goo.gl/TExAnHRe8uN71XeE8",
     },
     {
-      city: "CHITTAGONG",
-      branch: "CHITTAGONG Oﬃce",
+      city: "CHITTAGONG Oﬃce",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       // address: "Ground Floor-76/77, K.M Tower, Agrabad C/A",
       address:
         " K.M Tower, 76/77 Ground Floor, Agrabad Commercial Area, Agrabad",
       postal: "CHITTAGONG-4000, Bangladesh",
       phone: "+8801908-394899, +8801716-856162, +8801711-778666",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "https://maps.app.goo.gl/GzsqWFka14HbNPga8",
     },
     {
-      city: "BENAPOLE",
-      branch: "Benapole Oﬃce",
+      city: "BENAPOLE Oﬃce",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       address: "Benapole Bazar, Benapole, Jessore, Bangladesh",
       postal: "",
       phone: "01727-381633, +8801929-653945",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "https://maps.app.goo.gl/75w2b42avvHQeDCo7",
     },
     {
-      city: "Savar",
-      branch: "DEPZ Oﬃce",
+      city: "Savar Oﬃce(DEPZ)",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       address: "DEPZ Savar, Dhaka, Bangladesh",
       postal: "",
       phone: "+8801715-222888, +8801711-778777",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "https://maps.app.goo.gl/6dKXQpXE6FiZ7UrP8",
     },
 
     {
-      city: "KHULNA",
-      branch: "Mongla Oﬃce",
+      city: "KHULNA Oﬃce(Mongla)",
+      branch: "PROMICO LOGISTIC BANGLADESH LTD., TRS GLOBAL SERVICES LTD., TRS SYNDICATE, BADAL ENTERPRISE, R.R. FASHIONS",
       address: "House-40, Road-15, khalishpur, Khulna, Bangladesh",
       postal: "",
       phone: "+8801716-718016",
-      email: "info@trsgroup-bd.com",
+      email: "info@trsgroupbd.com",
       href: "https://share.google/YEc8cmLCb4yvu8lKP",
     },
   ];
@@ -98,21 +98,21 @@ const GlobalOffices: React.FC = () => {
                 <div className="flex items-center justify-between mb-2">
                   <div className="flex items-center gap-3">
                     {/* <Building2 className="w-6 h-6" /> */}
-                    <div className="mx-auto w-30 h-24 p-1 bg-white rounded-xl border border-emerald-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
+                    {/* <div className="mx-auto w-30 h-24 p-1 bg-white rounded-xl border border-emerald-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
                       <Image
-                        src="/Assets/trs-logo.png" // Add your values image
+                        src="/Assets/trs-logo.png" 
                         alt="Our Values"
                         width={240}
                         height={24}
                         className="object-contain"
                       />
-                    </div>
+                    </div> */}
                     <h3 className="text-xl font-bold">{office.city}</h3>
                   </div>
                 </div>
 
                 {office.branch && (
-                  <div className="inline-flex items-center px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full border border-white/30">
+                  <div className="inline-flex items-center px-3 py-1 bg-white/20 backdrop-blur-sm rounded-sm border border-white/30">
                     <span className="text-sm font-semibold">
                       {office.branch}
                     </span>
@@ -123,7 +123,7 @@ const GlobalOffices: React.FC = () => {
               {/* Content */}
               <div className="p-6 flex-1 flex flex-col">
                 {/* Address */}
-                <div className="mb-6">
+                <div className="">
                   <div className="flex items-start gap-3 mb-4">
                     <MapPin className="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
                     <div>

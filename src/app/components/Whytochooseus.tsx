@@ -164,7 +164,7 @@ const Whytochooseus: React.FC = () => {
                 className="object-contain"
               />
             </div>
-            Why To Choose Us
+            Why Choose Us
           </motion.h2>
 
           {/* <motion.p

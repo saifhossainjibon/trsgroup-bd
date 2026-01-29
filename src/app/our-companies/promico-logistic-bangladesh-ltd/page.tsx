@@ -20,7 +20,7 @@ export default function PromicoLogisticPage() {
       name: "Badal Chandra Dey",
       position: "Chairman",
       phoneNumber: "+8801711-772287",
-      email: "badal@trsgroup-bd.com",
+      email: "badal@trsgroupbd.com",
       image: "/founders/TRS GROUP 2.jpg",
       message: `
 At TRS Group, we believe that our true strength lies in our Honesty, Integrity, and commitment to quality Work. Every service we deliver is backed by a trustful approach and a fast and spirit mindset that keeps us ahead in this competitive industry. Our focus is always on building long-term partnerships based on respect, transparency, and performance. These values have made TRS Group a trusted name both at home and abroad.
@@ -32,7 +32,7 @@ The bondness between our clients, partners, and team members comes from our deep
       name: "Muhammad Rafiqul Islam",
       position: "Managing Director",
       phoneNumber: "+8801711-778444",
-      email: "rafiqul@trsgroup-bd.com",
+      email: "rafiqul@trsgroupbd.com",
       image: "/founders/TRS GROUP 5.jpg",
       message: `
         As the Managing Director of TRS Group, I take great pride in our commitment to honesty,
@@ -51,7 +51,7 @@ The bondness between our clients, partners, and team members comes from our deep
       name: "Jahidul Islam",
       position: "Deputy Managing Director",
       phoneNumber: "+8801711-778333",
-      email: "jahid@trsgroup-bd.com",
+      email: "jahid@trsgroupbd.com",
       image: "/founders/TRS GROUP.jpg",
       message: `
         At TRS Group, our journey has always been shaped by honesty and integrity.
@@ -72,7 +72,7 @@ The bondness between our clients, partners, and team members comes from our deep
       position: "Director",
       image: "/founders/TRS GROUP 1.jpg",
       phoneNumber: "+8801711-778555",
-      email: "eusuf@trsgroup-bd.com",
+      email: "eusuf@trsgroupbd.com",
       message: `
         At TRS Group, we stand proud as a symbol of honesty and integrity.
         Every member of our team works with a trustful mindset and brings a fast-spirited
@@ -90,7 +90,7 @@ The bondness between our clients, partners, and team members comes from our deep
       position: "Director",
       image: "/founders/TRS GROUP 3.jpg",
       phoneNumber: "+8801711-772286",
-      email: "bristi@trsgroup-bd.com",
+      email: "bristi@trsgroupbd.com",
       message: `
 TRS Group has always been a company where Honesty and Integrity come before everything else. I have witnessed how our trustful relationships with clients and partners have helped us grow stronger year after year. Our fast and spirit attitude keeps us motivated to achieve more, while our dedication to quality Work ensures we always deliver on our promises.
 
@@ -103,7 +103,7 @@ What I admire most about TRS Group is the cooperative environment that connects 
       position: "Director",
       image: "/founders/maysha rahman sraya.png",
       phoneNumber: "+8801873-936717",
-      email: "maysha@trsgroup-bd.com",
+      email: "maysha@trsgroupbd.com",
       message: `
 At TRS Group, we are more than just a business — we are a community rooted in trust and dedication. Our relationships with clients and partners are built on a foundation of transparency, hard work, and a shared drive for excellence. We believe that open communication and collaboration are the cornerstones of lasting partnerships and mutual growth.
 

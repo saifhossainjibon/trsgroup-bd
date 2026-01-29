@@ -293,10 +293,10 @@
 //                 <Mail size={16} className="text-white mt-1 flex-shrink-0" />
 //                 <div className="space-y-1">
 //                   <a
-//                     href="mailto:info@trsgroup-bd.com"
+//                     href="mailto:info@trsgroupbd.com"
 //                     className="text-md text-white hover:text-gray-300 transition-colors block"
 //                   >
-//                     info@trsgroup-bd.com
+//                     info@trsgroupbd.com
 //                   </a>
 //                 </div>
 //               </div>
@@ -662,10 +662,10 @@
 //                 <Mail size={16} className="text-white mt-1 flex-shrink-0" />
 //                 <div className="space-y-1">
 //                   <a
-//                     href="mailto:info@trsgroup-bd.com"
+//                     href="mailto:info@trsgroupbd.com"
 //                     className="text-md text-white hover:text-gray-300 transition-colors block"
 //                   >
-//                     info@trsgroup-bd.com
+//                     info@trsgroupbd.com
 //                   </a>
 //                 </div>
 //               </div>
@@ -1058,10 +1058,10 @@
 //                 </div>
 //                 <div className="space-y-1">
 //                   <a
-//                     href="mailto:info@trsgroup-bd.com"
+//                     href="mailto:info@trsgroupbd.com"
 //                     className="text-sm text-gray-700 hover:text-gray-900 transition-colors block"
 //                   >
-//                     info@trsgroup-bd.com
+//                     info@trsgroupbd.com
 //                   </a>
 //                 </div>
 //               </div>
@@ -1363,12 +1363,6 @@ const Footer: React.FC = () => {
                 </div>
                 <div className="space-y-1">
                   <a
-                    href="tel:+8801711778333"
-                    className="text-xl text-gray-700 hover:text-gray-900 transition-colors block"
-                  >
-                    +8801711-778333
-                  </a>
-                  <a
                     href="tel:+8801716856162"
                     className="text-xl text-gray-700 hover:text-gray-900 transition-colors block"
                   >
@@ -1383,10 +1377,10 @@ const Footer: React.FC = () => {
                 </div>
                 <div className="space-y-1">
                   <a
-                    href="mailto:info@trsgroup-bd.com"
+                    href="mailto:info@trsgroupbd.com"
                     className="text-xl text-gray-700 hover:text-gray-900 transition-colors block"
                   >
-                    info@trsgroup-bd.com
+                    info@trsgroupbd.com
                   </a>
                 </div>
               </div>

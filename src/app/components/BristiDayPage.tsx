@@ -42,11 +42,11 @@ export default function BristiDayPage() {
                 </a>
 
                 <a
-                  href="mailto:bristi@trsgroup-bd.com"
+                  href="mailto:bristi@trsgroupbd.com"
                   className="flex items-center justify-center gap-2 text-sm text-gray-800 font-semibold bg-white/95 hover:bg-white p-3 rounded-xl w-full shadow-md"
                 >
                   <Mail className="w-4 h-4 text-blue-600" />
-                  <span className="truncate">bristi@trsgroup-bd.com</span>
+                  <span className="truncate">bristi@trsgroupbd.com</span>
                 </a>
               </div>
             </div>
@@ -98,11 +98,11 @@ export default function BristiDayPage() {
                 </a>
 
                 <a
-                  href="mailto:bristi@trsgroup-bd.com"
+                  href="mailto:bristi@trsgroupbd.com"
                   className="flex items-center gap-2 text-sm md:text-base text-gray-800 font-semibold bg-white/95 hover:bg-white px-4 py-3 rounded-xl shadow-md"
                 >
                   <Mail className="w-4 h-4 md:w-5 md:h-5 text-blue-600" />
-                  <span className="">bristi@trsgroup-bd.com</span>
+                  <span className="">bristi@trsgroupbd.com</span>
                 </a>
               </div>
             </div>

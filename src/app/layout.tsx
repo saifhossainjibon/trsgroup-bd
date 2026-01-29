@@ -21,7 +21,7 @@
   
 //   openGraph: {
 //     type: "website",
-//     url: "https://www.trsgroup-bd.com/",
+//     url: "https://www.trsgroupbd.com/",
 //     title: "TRS GROUP | Empowering Your Business",
 //     description: "TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade.",
 //     images: "/Assets/trs group.png",
@@ -29,7 +29,7 @@
   
 //   twitter: {
 //     card: "summary_large_image",
-//     site: "https://www.trsgroup-bd.com/",
+//     site: "https://www.trsgroupbd.com/",
 //     title: "TRS GROUP | Empowering Your Business",
 //     description: "TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade.",
 //     images: "/Assets/trs group.png",
@@ -49,14 +49,14 @@
         
 //         {/* Open Graph / Facebook */}
 //         <meta property="og:type" content="website" />
-//         <meta property="og:url" content="https://www.trsgroup-bd.com/" />
+//         <meta property="og:url" content="https://www.trsgroupbd.com/" />
 //         <meta property="og:title" content="TRS GROUP | Empowering Your Business" />
 //         <meta property="og:description" content="TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade." />
 //         <meta property="og:image" content="/Assets/trs group.png" />
 
 //         {/* Twitter */}
 //         <meta property="twitter:card" content="/Assets/trs group.png" />
-//         <meta property="twitter:url" content="https://www.trsgroup-bd.com/"  />
+//         <meta property="twitter:url" content="https://www.trsgroupbd.com/"  />
 //         <meta property="twitter:title" content="TRS GROUP | Empowering Your Business" />
 //         <meta property="twitter:description" content="TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade." />
 //         <meta property="twitter:image" content="/Assets/trs group.png" />
@@ -96,7 +96,7 @@ export const metadata: Metadata = {
   
   openGraph: {
     type: "website",
-    url: "https://www.trsgroup-bd.com/",
+    url: "https://www.trsgroupbd.com/",
     title: "TRS GROUP | Empowering Your Business",
     description: "TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade.",
     images: [
@@ -111,7 +111,7 @@ export const metadata: Metadata = {
   
   twitter: {
     card: "summary_large_image",
-    site: "https://www.trsgroup-bd.com/",
+    site: "https://www.trsgroupbd.com/",
     title: "TRS GROUP | Empowering Your Business",
     description: "TRS Group — A trusted name in logistics and trade services. We value honesty, reliability, and speed with security. Serving local and international partners with dedication and integrity for over a decade.",
     images: "/Assets/trs group.png",

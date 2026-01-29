@@ -379,7 +379,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import { motion, Variants } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -400,9 +400,10 @@ const Services: React.FC = () => {
         "Managing your shipments end-to-end, ensuring timely delivery, customs clearance, and cost-effective logistics solutions.",
       image: "/Assets/services/2.jpg",
       features: [
-        "Door-to-door freight solutions",
-        "Customs documentation and clearance",
-        "Flexible transport options by air, sea, or land",
+        "Door To Door",
+        "Port To Door",
+        "Port To Customer/Agent",
+        "Supplier Door To Customer/Agent Port",
       ],
       slug: "freight-forwarding",
       color: "#1447e6",
@@ -414,52 +415,82 @@ const Services: React.FC = () => {
         "Delivering your parcels swiftly and safely, whether local or international, with full tracking and customer support.",
       image: "/Assets/services/6.jpg",
       features: [
-        "Express delivery with real-time tracking",
-        "Secure handling and packaging",
-        "Global network coverage",
+        "Door To Door",
+        "Port To Door",
+        "Port To Customer/Agent",
+        "Supplier Door To Customer/Agent Port",
       ],
       slug: "worldwide-courier-service",
       color: "#1447e6",
     },
     {
-      title: "Govt. Authorised Customs Clearing & Forwarding Agent",
+      title: "Govt. Authorised Customs Clearing & Forwarding Agent.",
       subtitle: "Certified Customs Handling",
       description:
         "Authorized to handle your imports and exports with full compliance, Fast delivery and ensuring smooth customs clearance.",
       image: "/Assets/services/1.jpg",
       features: [
-        "Certified customs clearance services",
-        "Expert documentation handling",
-        "Fast of import/export",
+        "Custom House (Dhaka, Chattogram, Mongla, Benapole, Pangaon)",
+        "EPZ (Dhaka, Adamjee, Cumilla, Chattogram)",
+        " I.C.D."
       ],
       slug: "Customs-Clearing-Forwarding",
       color: "#1447e6",
     },
     {
-      title: "Indentor & Outsourcing",
+      title: "Indentor",
+      subtitle: "Comprehensive Procurement Support",
+      description:
+        "Providing end-to-end procurement and outsourcing solutions to streamline your business operations and supply chain efficiency.",
+      image: "/Assets/services/Indentor.webp",
+      features: [
+        "Road",
+        "Construction",
+        "Property Deveoper",
+      ],
+      slug: "Indentor-&-Out-Sourcing",
+      color: "#1447e6",
+    },
+    {
+      title: "Outsourcing",
       subtitle: "Comprehensive Procurement Support",
       description:
         "Providing end-to-end procurement and outsourcing solutions to streamline your business operations and supply chain efficiency.",
       image: "/Assets/services/5.jpg",
       features: [
-        "Vendor selection and management",
-        "Cost-effective procurement solutions",
-        "Customized outsourcing services",
+        // "Vendor selection and management",
+        // "Cost-effective procurement solutions",
+        // "Customized outsourcing services",
       ],
       slug: "Indentor-&-Out-Sourcing",
       color: "#1447e6",
     },
     {
       title:
-        "Importer, Exporter, Supplier & Our Brand TRS GROUP Readymade Garments and Others",
+        "Importer, Exporter & Supplier",
       subtitle: "Seamless Global Trade Solutions",
       description:
         "Facilitating international trade with trusted sourcing, procurement, and supply chain management solutions for businesses worldwide.",
       image: "/Assets/services/3.jpg",
       features: [
-        "Reliable sourcing from global markets",
-        "Efficient import/export compliance",
-        "Optimized supply chain solutions",
+        // "Reliable sourcing from global markets",
+        // "Efficient import/export compliance",
+        // "Optimized supply chain solutions",
+      ],
+      slug: "Importar-Exporter-Supplier",
+      color: "#1447e6",
+    },
+    {
+      title:
+        "Our Brand TRS GROUP Readymade Garments and Others",
+      subtitle: "Seamless Global Trade Solutions",
+      description:
+        "Facilitating international trade with trusted sourcing, procurement, and supply chain management solutions for businesses worldwide.",
+      image: "/Assets/cloth/15.jpg",
+      features: [
+        // "Reliable sourcing from global markets",
+        // "Efficient import/export compliance",
+        // "Optimized supply chain solutions",
       ],
       slug: "Importar-Exporter-Supplier",
       color: "#1447e6",
@@ -471,9 +502,9 @@ const Services: React.FC = () => {
         "Delivering reliable transportation and logistics services tailored to your business needs, from manufacturing to distribution.",
       image: "/Assets/services/4.jpg",
       features: [
-        "End-to-end logistics planning",
-        "Timely and secure transportation",
-        "Fleet and route optimization",
+        // "End-to-end logistics planning",
+        // "Timely and secure transportation",
+        // "Fleet and route optimization",
       ],
       slug: "Transportion",
       color: "#1447e6",
@@ -563,14 +594,14 @@ const Services: React.FC = () => {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
-        <motion.div className="text-center pb-16" variants={containerVariants}>
+        <motion.div className="text-center" variants={containerVariants}>
           <motion.h2
             className="mb-6 text-4xl lg:text-5xl xl:text-6xl font-bold text-white font-serif tracking-wide leading-tight"
             variants={titleVariants}
           >
             <div className="mx-auto w-36 h-30 p-1 bg-white rounded-xl border border-emerald-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
               <Image
-                src="/Assets/trs-logo.png" // Add your values image
+                src="/Assets/trs-logo.png" 
                 alt="Our Values"
                 width={240}
                 height={24}
@@ -618,7 +649,7 @@ const Services: React.FC = () => {
                   </motion.p> */}
 
                   {/* Features */}
-                  {/* <motion.div
+                  <motion.div
                     className="space-y-3 mb-8"
                     variants={containerVariants}
                   >
@@ -626,7 +657,6 @@ const Services: React.FC = () => {
                       <motion.div
                         key={featureIndex}
                         className="flex items-center gap-3"
-                        variants={featureVariants}
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
@@ -634,7 +664,7 @@ const Services: React.FC = () => {
                           delay: index * 0.1 + featureIndex * 0.1 + 0.7,
                         }}
                       >
-                        <motion.div variants={checkVariants} whileHover="hover">
+                        <motion.div  whileHover="hover">
                           <Check
                             className="w-5 h-5"
                             strokeWidth={3}
@@ -644,7 +674,7 @@ const Services: React.FC = () => {
                         <span className="text-gray-700">{feature}</span>
                       </motion.div>
                     ))}
-                  </motion.div> */}
+                  </motion.div>
 
                   {/* Button */}
                   <motion.div

@@ -37,7 +37,7 @@ const AboutUs: React.FC = () => {
         { CName: "Badal Enterprise", position: "Proprietor" },
       ],
       phoneNumber: "+8801711-772287",
-      email: "badal@trsgroup-bd.com",
+      email: "badal@trsgroupbd.com",
       image: "/founders/TRS GROUP 2.jpg",
     },
     {
@@ -54,7 +54,7 @@ const AboutUs: React.FC = () => {
         { CName: "Al-Fouad Transport Agency", position: "Proprietor" },
       ],
       phoneNumber: "+8801711-778444",
-      email: "rafiqul@trsgroup-bd.com",
+      email: "rafiqul@trsgroupbd.com",
       image: "/founders/TRS GROUP 5.jpg",
     },
     {
@@ -68,7 +68,7 @@ const AboutUs: React.FC = () => {
         { CName: "TRS Global Services Ltd.", position: "Chairman" },
       ],
       phoneNumber: "+8801711-778333",
-      email: "jahid@trsgroup-bd.com",
+      email: "jahid@trsgroupbd.com",
       image: "/founders/TRS GROUP.jpg",
     },
     {
@@ -82,7 +82,7 @@ const AboutUs: React.FC = () => {
         },
       ],
       phoneNumber: "+8801711-778555",
-      email: "eusuf@trsgroup-bd.com",
+      email: "eusuf@trsgroupbd.com",
       image: "/founders/TRS GROUP 1.jpg",
     },
     {
@@ -92,7 +92,7 @@ const AboutUs: React.FC = () => {
       position: "Director",
       image: "/founders/TRS GROUP 4.jpg",
       phoneNumber: "+8801711-778666",
-      email: "sudip@trsgroup-bd.com",
+      email: "sudip@trsgroupbd.com",
     },
     {
       id: 6,
@@ -103,7 +103,7 @@ const AboutUs: React.FC = () => {
       ],
       image: "/founders/TRS GROUP 3.jpg",
       phoneNumber: "+8801711-772286",
-      email: "bristi@trsgroup-bd.com",
+      email: "bristi@trsgroupbd.com",
     },
     {
       id: 7,
@@ -114,7 +114,7 @@ const AboutUs: React.FC = () => {
       ],
       image: "/founders/maysha rahman sraya.png",
       phoneNumber: "+8801873-936717",
-      email: "maysha@trsgroup-bd.com",
+      email: "maysha@trsgroupbd.com",
     },
   ];
   const teamMembers = [

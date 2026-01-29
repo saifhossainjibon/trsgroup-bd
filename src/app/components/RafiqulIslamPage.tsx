@@ -42,11 +42,11 @@ export default function RafiqulIslamPage() {
                 </a>
 
                 <a
-                  href="mailto:rafiqul@trsgroup-bd.com"
+                  href="mailto:rafiqul@trsgroupbd.com"
                   className="flex items-center justify-center gap-2 text-sm text-gray-800 font-semibold bg-white/95 hover:bg-white p-3 rounded-xl w-full shadow-md"
                 >
                   <Mail className="w-4 h-4 text-blue-600" />
-                  <span className="truncate">rafiqul@trsgroup-bd.com</span>
+                  <span className="truncate">rafiqul@trsgroupbd.com</span>
                 </a>
               </div>
             </div>
@@ -213,11 +213,11 @@ export default function RafiqulIslamPage() {
                 </a>
 
                 <a
-                  href="mailto:rafiqul@trsgroup-bd.com"
+                  href="mailto:rafiqul@trsgroupbd.com"
                   className="flex items-center gap-2 text-sm md:text-base text-gray-800 font-semibold bg-white/95 hover:bg-white px-4 py-3 rounded-xl shadow-md"
                 >
                   <Mail className="w-4 h-4 md:w-5 md:h-5 text-blue-600" />
-                  <span className="">rafiqul@trsgroup-bd.com</span>
+                  <span className="">rafiqul@trsgroupbd.com</span>
                 </a>
               </div>
             </div>

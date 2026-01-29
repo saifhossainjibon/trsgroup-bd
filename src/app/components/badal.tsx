@@ -42,11 +42,11 @@ export default function BadalPage() {
                 </a>
 
                 <a
-                  href="mailto:badal@trsgroup-bd.com"
+                  href="mailto:badal@trsgroupbd.com"
                   className="flex items-center justify-center gap-2 text-sm text-gray-800 font-semibold bg-white/95 hover:bg-white p-3 rounded-xl w-full shadow-md"
                 >
                   <Mail className="w-4 h-4 text-blue-600" />
-                  <span className="truncate">badal@trsgroup-bd.com</span>
+                  <span className="truncate">badal@trsgroupbd.com</span>
                 </a>
               </div>
             </div>
@@ -124,11 +124,11 @@ export default function BadalPage() {
                 </a>
 
                 <a
-                  href="mailto:badal@trsgroup-bd.com"
+                  href="mailto:badal@trsgroupbd.com"
                   className="flex items-center gap-2 text-sm md:text-base text-gray-800 font-semibold bg-white/95 hover:bg-white px-4 py-3 rounded-xl shadow-md"
                 >
                   <Mail className="w-4 h-4 md:w-5 md:h-5 text-blue-600" />
-                  <span className="">badal@trsgroup-bd.com</span>
+                  <span className="">badal@trsgroupbd.com</span>
                 </a>
               </div>
             </div>

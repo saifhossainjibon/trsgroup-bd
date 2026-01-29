@@ -29,9 +29,9 @@
 //   };
 
 //   const titleVariants: Variants = {
-//     hidden: { 
-//       opacity: 0, 
-//       y: 30 
+//     hidden: {
+//       opacity: 0,
+//       y: 30
 //     },
 //     visible: {
 //       opacity: 1,
@@ -44,9 +44,9 @@
 //   };
 
 //   const textVariants: Variants = {
-//     hidden: { 
-//       opacity: 0, 
-//       y: 20 
+//     hidden: {
+//       opacity: 0,
+//       y: 20
 //     },
 //     visible: {
 //       opacity: 1,
@@ -59,11 +59,9 @@
 //     }
 //   };
 
-
-
 //   const imageVariants: Variants = {
-//     hidden: { 
-//       opacity: 0, 
+//     hidden: {
+//       opacity: 0,
 //       x: 100,
 //       scale: 1.1
 //     },
@@ -86,9 +84,9 @@
 //   };
 
 //   const buttonVariants: Variants = {
-//     hidden: { 
-//       opacity: 0, 
-//       scale: 0.9 
+//     hidden: {
+//       opacity: 0,
+//       scale: 0.9
 //     },
 //     visible: {
 //       opacity: 1,
@@ -113,33 +111,32 @@
 //   };
 
 //   return (
-//     <motion.section 
+//     <motion.section
 //       className="bg-gray-50 py-20 px-4"
 //       initial="hidden"
 //       whileInView="visible"
 //       viewport={{ once: true, margin: "-50px" }}
 //     >
 //       <div className=" rounded-4xl bg-gradient-to-br from-gray-900 via-gray-900 to-black max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-center py-10 relative overflow-hidden">
-        
-        
+
 //         {/* Content Section */}
-//         <motion.div 
+//         <motion.div
 //           className="w-full lg:w-[55%] lg:mb-0 z-10"
 //           variants={containerVariants}
 //         >
-//           <motion.h2 
+//           <motion.h2
 //             className="text-3xl font-serif  sm:text-4xl md:text-4xl lg:text-5xl font-bold text-white mb-6 text-center lg:text-left "
 //             variants={titleVariants}
 //           >
 //             Our{" "}
-//             <motion.span 
+//             <motion.span
 //               className="bg-gradient-to-r from-sky-300 to-blue-300 bg-clip-text text-transparent"
 //               initial={{ backgroundPosition: "0% 50%" }}
 //               whileInView={{ backgroundPosition: "100% 50%" }}
-//               transition={{ 
-//                 duration: 2, 
-//                 repeat: Infinity, 
-//                 repeatType: "reverse" 
+//               transition={{
+//                 duration: 2,
+//                 repeat: Infinity,
+//                 repeatType: "reverse"
 //               }}
 //               style={{
 //                 backgroundSize: "200% 200%"
@@ -149,7 +146,7 @@
 //             </motion.span>
 //           </motion.h2>
 
-//           <motion.p 
+//           <motion.p
 //             className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed text-center lg:text-left mb-8"
 //             variants={textVariants}
 //           >
@@ -158,11 +155,11 @@
 //           </motion.p>
 
 //           {/* Brands Grid */}
-//           <motion.div 
+//           <motion.div
 //             className="mb-8"
 //             variants={containerVariants}
 //           >
-//             <motion.div 
+//             <motion.div
 //               className="grid grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6"
 //               variants={containerVariants}
 //             >
@@ -174,10 +171,9 @@
 //                   custom={index}
 //                 >
 
-
-//                   <motion.div 
+//                   <motion.div
 //                     className="relative w-14 h-10 sm:w-20 sm:h-12 transition-all duration-300 z-10"
- 
+
 //                   >
 //                     <Image
 //                       src={brand.icon}
@@ -193,7 +189,7 @@
 //           </motion.div>
 
 //           {/* CTA Button */}
-//           <motion.div 
+//           <motion.div
 //             className="text-center lg:text-left"
 //             variants={buttonVariants}
 //           >
@@ -209,7 +205,7 @@
 //                     whileHover={{ x: "100%" }}
 //                     transition={{ duration: 0.8 }}
 //                   />
-                  
+
 //                   <span className="relative z-10">Explore Our Services</span>
 //                 </motion.button>
 //               </Link> */}
@@ -217,11 +213,11 @@
 //         </motion.div>
 
 //         {/* Image Section */}
-//         <motion.div 
+//         <motion.div
 //           className="w-full lg:w-[45%] flex items-center justify-center mt-8 lg:mt-0 z-10"
 //           variants={imageVariants}
 //         >
-//           <motion.div 
+//           <motion.div
 //             className="relative w-full max-w-2xl h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl"
 //             whileHover="hover"
 //           >
@@ -230,7 +226,7 @@
 //               className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl"
 //               whileHover={{ opacity: 0.3 }}
 //             />
-            
+
 //             <Image
 //               src="/Assets/map.png"
 //               alt="Global Network"
@@ -247,11 +243,6 @@
 
 // export default GlobalNetworks;
 
-
-
-
-
-
 "use client";
 import React from "react";
 import { motion, Variants } from "framer-motion";
@@ -259,62 +250,66 @@ import Image from "next/image";
 
 function GlobalNetworks() {
   const partners = [
-    { 
-      id: 1, 
+    {
+      id: 1,
       image: "/Assets/globalpartner/1.png",
       name: "BEYOGLU INTERNATIONAL SPEDITION GmbH, HAMBURG",
       address: "BUROANSCHRIFT, WENDENSTRASSE 279, DE-20537, HAMBURG, GERMANY",
       telephone: "+494088145237",
-      web: "https://www.beyoglu-spedition.de"
+      web: "https://www.beyoglu-spedition.de",
     },
-    { 
-      id: 2, 
+    {
+      id: 2,
       image: "/Assets/globalpartner/2.png",
       name: "American Shiping Line (Herein after ASL)",
-      address: "2E, VALLEY BLVD.,#200 B, ALHAMBRA, CA 91801, USA"
+      address: "2E, VALLEY BLVD.,#200 B, ALHAMBRA, CA 91801, USA",
     },
-    { 
-      id: 3, 
+    {
+      id: 3,
       image: "/Assets/globalpartner/3.png",
       name: "Smart Logistics Co. Ltd. (Korea) (SLCL)",
-      address: "2F, 25, 40 Gil, Hangangdaero, Yongsan-Gu, Seoul, Korea (04382)"
+      address: "2F, 25, 40 Gil, Hangangdaero, Yongsan-Gu, Seoul, Korea (04382)",
     },
-    { 
-      id: 4, 
+    {
+      id: 4,
       image: "/Assets/globalpartner/4.png",
       name: "INNO GLOBAL LOGISTICS (M)",
-      address: "SND BHD NO. 31B, TINGKAT DUA, JALAN JELAI 10/KS1, TELOK GADONG BESAR, 42000 PORT KLANG, SELANGOR, MALAYSIA"
+      address:
+        "SND BHD NO. 31B, TINGKAT DUA, JALAN JELAI 10/KS1, TELOK GADONG BESAR, 42000 PORT KLANG, SELANGOR, MALAYSIA",
     },
-    { 
-      id: 5, 
+    {
+      id: 5,
       image: "/Assets/globalpartner/5.png",
       name: "MULTI CARGO EXPRESS SDN. BHD",
-      address: "No. 28 & 30, Jalan Persiaran jubli Perak 22/1, Section 22, 40400 Shah Alam, Selangor, Malaysia."
+      address:
+        "No. 28 & 30, Jalan Persiaran jubli Perak 22/1, Section 22, 40400 Shah Alam, Selangor, Malaysia.",
     },
-    { 
-      id: 6, 
+    {
+      id: 6,
       image: "/Assets/globalpartner/6.png",
       name: "Freight Links express (Thailand) Co. Ltd",
-      address: "507/321 Freight Links Building, Soi Sathu Pradit 31(Nakorn Thai Soi 4), Sathu Pradit Road, Chongnonsi, Yannawa, Bangkok 10120, Thailand",
+      address:
+        "507/321 Freight Links Building, Soi Sathu Pradit 31(Nakorn Thai Soi 4), Sathu Pradit Road, Chongnonsi, Yannawa, Bangkok 10120, Thailand",
       telephone: "+66-22102888",
-      email: "vichai@freightlinks.co.th"
+      email: "vichai@freightlinks.co.th",
     },
-    { 
-      id: 7, 
+    {
+      id: 7,
       image: "/Assets/globalpartner/7.png",
       name: "Shenzhen Sino-Ocean International Transportation Ltd.",
-      address: "4F, West Block, Building 428, No. 43, Bagua Road, Futian District Shenzhen, China",
+      address:
+        "4F, West Block, Building 428, No. 43, Bagua Road, Futian District Shenzhen, China",
       telephone: "+8675561308515",
-      email: "sales301@sinooceancn.com"
+      email: "sales301@sinooceancn.com",
     },
-    { 
-      id: 8, 
+    {
+      id: 8,
       image: "/Assets/globalpartner/8.png",
       name: "GREENLORD RESOURCES LIMITED",
       address: "7IPAYE CLOSE, IDIMU, BOX 2670 APARA LAGOS, NIGERIA",
       telephone: "+2348181640066, +2348022778137",
       email: "info@greenlordlted.com, greenseedmail@gmail.com",
-      web: "https://www.greenlordltd.com"
+      web: "https://www.greenlordltd.com",
     },
   ];
 
@@ -325,31 +320,31 @@ function GlobalNetworks() {
       opacity: 1,
       transition: {
         staggerChildren: 0.1,
-        duration: 0.8
-      }
-    }
+        duration: 0.8,
+      },
+    },
   };
 
   const titleVariants: Variants = {
-    hidden: { 
-      opacity: 0, 
-      y: 30 
+    hidden: {
+      opacity: 0,
+      y: 30,
     },
     visible: {
       opacity: 1,
       y: 0,
       transition: {
         duration: 0.8,
-        ease: "easeOut"
-      }
-    }
+        ease: "easeOut",
+      },
+    },
   };
 
   const cardVariants: Variants = {
-    hidden: { 
-      opacity: 0, 
+    hidden: {
+      opacity: 0,
       y: 30,
-      scale: 0.9
+      scale: 0.9,
     },
     visible: {
       opacity: 1,
@@ -357,8 +352,8 @@ function GlobalNetworks() {
       scale: 1,
       transition: {
         duration: 0.6,
-        ease: "easeOut"
-      }
+        ease: "easeOut",
+      },
     },
     hover: {
       y: -8,
@@ -366,18 +361,18 @@ function GlobalNetworks() {
       boxShadow: "0 25px 50px rgba(0, 0, 0, 0.15)",
       transition: {
         duration: 0.3,
-        ease: "easeInOut"
-      }
-    }
+        ease: "easeInOut",
+      },
+    },
   };
 
   // Function to handle website clicks
   const handleWebsiteClick = (url: string) => {
-    window.open(url, '_blank', 'noopener,noreferrer');
+    window.open(url, "_blank", "noopener,noreferrer");
   };
 
   return (
-    <motion.section 
+    <motion.section
       className="bg-blue-50 py-20 px-4"
       initial="hidden"
       whileInView="visible"
@@ -385,35 +380,40 @@ function GlobalNetworks() {
     >
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
-        <motion.div 
-          className="text-center mb-16"
-          variants={containerVariants}
-        >
-          <motion.h2 
+        <motion.div className="text-center mb-16" variants={containerVariants}>
+          <motion.h2
             className="text-4xl leading-tight pb-2 md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-gray-800 to-blue-600 font-serif bg-clip-text text-transparent mb-6"
             variants={titleVariants}
           >
-            <motion.span 
+            <motion.span
               className=""
               initial={{ backgroundPosition: "0% 50%" }}
               whileInView={{ backgroundPosition: "100% 50%" }}
-              transition={{ 
-                duration: 2, 
-                repeat: Infinity, 
-                repeatType: "reverse" 
+              transition={{
+                duration: 2,
+                repeat: Infinity,
+                repeatType: "reverse",
               }}
               style={{
-                backgroundSize: "200% 200%"
+                backgroundSize: "200% 200%",
               }}
             >
-              International Companies Who Authorized Us as Their Agent
+              <div className="mx-auto w-36 h-30 p-1 bg-white rounded-xl border border-emerald-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
+                <Image
+                  src="/Assets/trs-logo.png" // Add your values image
+                  alt="Our Values"
+                  width={240}
+                  height={24}
+                  className="object-contain"
+                />
+              </div>
+              Our Foreign Counterpart
             </motion.span>
           </motion.h2>
-
         </motion.div>
 
         {/* Partners Grid */}
-        <motion.div 
+        <motion.div
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
           variants={containerVariants}
         >
@@ -436,43 +436,53 @@ function GlobalNetworks() {
                   />
                 </div>
               </div>
-              
+
               {/* Company Name */}
               <h3 className="text-lg font-bold text-white mb-4 text-center group-hover:text-blue-600 transition-colors duration-300 leading-tight">
                 {partner.name}
               </h3>
-              
+
               {/* Address */}
               <div className="mb-6">
                 <p className="text-base text-white leading-relaxed whitespace-pre-line">
                   {partner.address}
                 </p>
               </div>
-              
+
               {/* Contact Information */}
               <div className="space-y-3">
                 {partner.telephone && (
                   <div className="flex items-start">
-                    <span className="text-sm text-white font-semibold min-w-[80px]">PHONE:</span>
-                    <span className="text-sm text-white">{partner.telephone}</span>
+                    <span className="text-sm text-white font-semibold min-w-[80px]">
+                      PHONE:
+                    </span>
+                    <span className="text-sm text-white">
+                      {partner.telephone}
+                    </span>
                   </div>
                 )}
-                
+
                 {partner.email && (
                   <div className="flex items-start">
-                    <span className="text-sm text-white font-semibold min-w-[80px]">EMAIL:</span>
-                    <span className="text-sm text-white break-all">{partner.email}</span>
+                    <span className="text-sm text-white font-semibold min-w-[80px]">
+                      EMAIL:
+                    </span>
+                    <span className="text-sm text-white break-all">
+                      {partner.email}
+                    </span>
                   </div>
                 )}
-                
+
                 {partner.web && (
                   <div className="flex items-start">
-                    <span className="text-sm text-white font-semibold min-w-[80px]">WEB:</span>
+                    <span className="text-sm text-white font-semibold min-w-[80px]">
+                      WEB:
+                    </span>
                     <button
                       onClick={() => handleWebsiteClick(partner.web!)}
                       className="text-sm text-blue-100 font-semibold group-hover:text-blue-700 transition-colors duration-300 hover:underline cursor-pointer text-left break-all"
                     >
-                      {partner.web.replace('https://', '')}
+                      {partner.web.replace("https://", "")}
                     </button>
                   </div>
                 )}

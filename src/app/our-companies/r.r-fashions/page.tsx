@@ -52,7 +52,7 @@ export default function RRFashionsPage() {
       name: "Muhammad Rafiqul Islam",
       position: "Proprietor",
       phoneNumber: "+8801711-778444",
-      email: "rafiqul@trsgroup-bd.com",
+      email: "rafiqul@trsgroupbd.com",
       image: "/founders/TRS GROUP 5.jpg",
       message: `
         As the Managing Director of R.R Fashions, I take great pride in our commitment to honesty,

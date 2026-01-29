@@ -6,7 +6,7 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  Sparkles,
+  // Sparkles,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -127,9 +127,9 @@ const BlogPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white -mt-6">
+    <div className="min-h-screen  -mt-6">
       {/* Hero Section - Always show since we removed the prop */}
-      <section className="p-8 relative flex items-end overflow-hidden">
+      {/* <section className="p-8 relative flex items-end overflow-hidden">
         <div className="absolute inset-0 bg-[url('/Assets/trs-group-blogs-articles.png')] bg-cover bg-right bg-no-repeat"></div>
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative max-w-6xl p-6">
@@ -147,15 +147,15 @@ const BlogPage = () => {
             logistics and business world.
           </p>
         </div>
-      </section>
+      </section> */}
 
       {/* Featured Blog */}
       {currentBlogs.length > 0 && (
-        <section className="py-16 lg:py-20 bg-slate-50">
+        <section className="py-16 lg:py-20 bg-blue-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-10 lg:mb-12">
               <h2 className="mb-6 text-4xl lg:text-5xl xl:text-6xl font-bold bg-gradient-to-r from-gray-800 to-blue-600 bg-clip-text  font-serif  tracking-wide text-transparent leading-tight">
-                Featured Blogs
+                Featured News
               </h2>
             </div>
 
@@ -209,11 +209,11 @@ const BlogPage = () => {
       )}
 
       {/* Blog Grid */}
-      <section className="py-16 lg:py-20 bg-gray-50">
+      <section className="py-16 lg:py-20 bg-blue-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 lg:mb-16">
             <h2 className="mb-6 text-4xl lg:text-5xl xl:text-6xl font-bold bg-gradient-to-r from-gray-800 to-blue-600 bg-clip-text  font-serif  tracking-wide text-transparent leading-tight">
-              All Blogs
+              All News
             </h2>
           </div>
 

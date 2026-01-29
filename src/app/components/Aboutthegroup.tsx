@@ -755,13 +755,13 @@ const Aboutthegroup: React.FC = () => {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Title */}
         <motion.div className="text-center pb-12" variants={itemVariants}>
-          <Image
+          {/* <Image
             src="/Assets/trs-logo.png"
             alt="TRS Group Logo"
             width={160}
             height={100}
             className="w-1/8 h-full object-contain rounded-2xl shadow-xl mx-auto p-3 bg-white"
-          />
+          /> */}
 
           <h2 className="text-4xl lg:text-5xl xl:text-6xl font-extrabold bg-gradient-to-r from-gray-800 to-blue-600 bg-clip-text font-serif tracking-wide text-transparent leading-tight">
             Our Establishment
@@ -771,6 +771,16 @@ const Aboutthegroup: React.FC = () => {
         {/* Main Content Grid */}
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-16 lg:mb-20">
           {/* Text Content */}
+                    {/* Image Section */}
+          <div className="relative w-full h-[500px] bg-white rounded-xl border border-blue-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
+            <Image
+              src="/Assets/trs-logo.png" // Add your values image
+              alt="Our Values"
+              width={440}
+              height={24}
+              className="object-contain"
+            />
+          </div>
           <motion.div className="space-y-6" variants={containerVariants}>
             <motion.div className="space-y-4" variants={itemVariants}>
               <motion.p
@@ -822,16 +832,7 @@ const Aboutthegroup: React.FC = () => {
             </motion.div> */}
           </motion.div>
 
-          {/* Image Section */}
-          <div className="relative w-full h-[500px] bg-white rounded-xl border border-blue-100/60 flex items-center justify-center transition-all duration-500 shadow-xl">
-            <Image
-              src="/Assets/trs-logo.png" // Add your values image
-              alt="Our Values"
-              width={440}
-              height={24}
-              className="object-contain"
-            />
-          </div>
+
           {/* <motion.div className="relative" variants={imageVariants}>
             <motion.div
               className="relative w-full h-[500px] bg-cover bg-center shadow-2xl rounded-lg overflow-hidden"

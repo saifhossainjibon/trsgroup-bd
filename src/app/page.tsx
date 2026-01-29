@@ -11,6 +11,8 @@ import Important from "./components/important";
 // import TeamSection from "./components/Button3D";
 // import BusinessCard from "./components/BusinessCard";
 import HeroBanner from "./components/finalHero";
+import BlogPage from "./blogs/page";
+// import Scrollnext from "./components/Scrollnext";
 // import Clientscrool from "./components/Clientscrool";
 // import HeroBanner from "./components/herobanner";
 // import Blog from "./blogs/page";
@@ -18,6 +20,7 @@ import HeroBanner from "./components/finalHero";
 export default function Home() {
   return (
     <div className="">
+      {/* <Scrollnext/> */}
       <HeroBanner/>
       {/* <HeroBanner/> */}
       {/* <TeamSection/> */}
@@ -34,7 +37,7 @@ export default function Home() {
         <Important />
       </section>
       <GlobalOffices />
-      {/* <Blog showHero={false} /> */}
+      <BlogPage />
     </div>
   );
 }

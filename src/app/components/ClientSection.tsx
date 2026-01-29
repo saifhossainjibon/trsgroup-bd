@@ -2,7 +2,7 @@ import Image from "next/image";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import Scrollnext from "./Scrollnext";
+// import Scrollnext from "./Scrollnext";
 
 const brands = [
   { id: 1, icon: "/Assets/client logo/1.png" },
@@ -68,7 +68,7 @@ export default function ClientSection() {
           </div>
         </div>
       </div>
-      <Scrollnext />
+      {/* <Scrollnext /> */}
     </section>
   );
 }

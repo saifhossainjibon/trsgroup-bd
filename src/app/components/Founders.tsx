@@ -12,7 +12,7 @@ const Founders: React.FC<FoundersProps> = ({ companyName = "TRS Group" }) => {
       name: "Jahidul Islam",
       position: "Chairman",
       phoneNumber: "+8801711-778333",
-      email: "jahid@trsgroup-bd.com",
+      email: "jahid@trsgroupbd.com",
       image: "/founders/TRS GROUP.jpg",
       message: `
         At ${companyName}, our journey has always been shaped by honesty and integrity.
@@ -31,7 +31,7 @@ const Founders: React.FC<FoundersProps> = ({ companyName = "TRS Group" }) => {
       name: "Muhammad Rafiqul Islam",
       position: "Managing Director",
       phoneNumber: "+8801711-778444",
-      email: "rafiqul@trsgroup-bd.com",
+      email: "rafiqul@trsgroupbd.com",
       image: "/founders/TRS GROUP 5.jpg",
       message: `
         As the Managing Director of ${companyName}, I take great pride in our commitment to honesty,
@@ -51,7 +51,7 @@ const Founders: React.FC<FoundersProps> = ({ companyName = "TRS Group" }) => {
       position: "Deputy Managing Director",
       image: "/founders/TRS GROUP 1.jpg",
       phoneNumber: "+8801711-778555",
-      email: "eusuf@trsgroup-bd.com",
+      email: "eusuf@trsgroupbd.com",
       message: `
         At ${companyName}, we stand proud as a symbol of honesty and integrity.
         Every member of our team works with a trustful mindset and brings a fast-spirited
@@ -69,7 +69,7 @@ const Founders: React.FC<FoundersProps> = ({ companyName = "TRS Group" }) => {
       position: "Director",
       image: "/founders/TRS GROUP 4.jpg",
       phoneNumber: "+8801711-778666",
-      email: "sudip@trsgroup-bd.com",
+      email: "sudip@trsgroupbd.com",
       message: `
         ${companyName} is more than just a company — it is a family built on honesty and integrity.
         Our trustful connections with clients and partners are the result of dedicated work
